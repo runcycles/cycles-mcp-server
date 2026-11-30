@@ -1,5 +1,9 @@
 # Cycles Protocol v0.1.24 — MCP Server Audit
 
+## 2026-11-30 — Dependabot dependency review
+
+PR #281 pins the Scorecard action to upstream v2.6.0. PR #284 updates both the TypeScript ESLint plugin and parser to 8.74.0 in the lockfile, covering #283. PRs #286 and #287 were declined because Vitest 5.1.2 and its matching coverage provider exclude the Node 20 test target.
+
 ## 2026-11-22 — Dependabot dependency review
 
 PRs #275 and #278 updated the TypeScript ESLint parser to 8.73.0 and ESLint to 10.15.0. After a lockfile rebase, PR #276 aligned the plugin with the parser at 8.73.0 and passed the Node 20 and 22 test jobs.
