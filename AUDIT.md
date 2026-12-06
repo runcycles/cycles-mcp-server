@@ -2,6 +2,8 @@
 
 ## 2026-12-06 — Dependabot dependency review
 
+PR #290 updates cross-spawn to 7.1.2 in the lockfile.
+
 PR #288 pins actions/setup-node to upstream v7.2.0. PR #289 updates the development lockfile to ESLint 10.16.0.
 
 ## 2026-11-30 — Dependabot dependency review
